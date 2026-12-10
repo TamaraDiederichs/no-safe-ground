@@ -1,18 +1,22 @@
 # No Safe Ground
 
-Ein narratives Entscheidungsspiel zur Erinnerung an den Holocaust und zur Frage der Wiedergutmachung. Die Spielenden begleiten das jüdische Mädchen Mira Lindner (fiktive, aus Interviews verdichtete Figur) in mehreren Akten durch Flucht, Verstecken, Befreiung und die Frage nach Wiedergutmachung. In jedem Akt sind Entscheidungen zu treffen, die sich teils erst später auswirken. Es gibt keinen „Sieg“.
+> **Studentischer Prototyp, kein fertiges Lernspiel.** Das Spiel ist in einem Seminar entstanden und weder vollständig ausgearbeitet noch in der Bildungspraxis erprobt. Es kann getestet, untersucht und weiterentwickelt werden.
 
-## Didaktische Hinweise
+Prototyp eines narrativen Entscheidungsspiels zur Erinnerung an den Holocaust und zur Frage der Wiedergutmachung. Die Spielenden begleiten das jüdische Mädchen Mira Lindner (fiktive, aus Interviews verdichtete Figur) in mehreren Akten durch Flucht, Verstecken, Befreiung und die Frage nach Wiedergutmachung. In jedem Akt sind Entscheidungen zu treffen, die sich teils erst später auswirken. Es gibt keinen „Sieg“.
+
+## Didaktisches Konzept (Planung des Teams)
+
+Die folgenden Angaben beschreiben, was das Team mit dem Spiel erreichen wollte. Ob der Prototyp diese Ziele erreicht, ist noch nicht erprobt.
 
 | | |
 |---|---|
-| **Zielgruppe** | Erwachsene, Einzelspiel; alle, die etwas über das Leben verfolgter Menschen lernen möchten |
-| **Lernziele** | Mitgefühl und Respekt; Auseinandersetzung mit der Frage der Wiedergutmachung; Grenzen materieller Wiedergutmachung erkennen; Erinnerung als Verantwortung der Lebenden |
-| **Besonderheiten** | Fokus auf menschliche Erfahrungen statt Spektakel; einzelne Akte separat spielbar; Entscheidungen mit verzögerter Wirkung; kein Gewinn möglich |
+| **Gedachte Zielgruppe** | Erwachsene, Einzelspiel; alle, die etwas über das Leben verfolgter Menschen lernen möchten |
+| **Angestrebte Lernziele** | Mitgefühl und Respekt; Auseinandersetzung mit der Frage der Wiedergutmachung; Grenzen materieller Wiedergutmachung erkennen; Erinnerung als Verantwortung der Lebenden |
+| **Konzeptmerkmale** | Fokus auf menschliche Erfahrungen statt Spektakel; einzelne Akte separat spielbar; Entscheidungen mit verzögerter Wirkung; kein Gewinn möglich |
 | **Grundlage** | Zeitzeugeninterviews aus dem Projekt „Die Wirkung der Wiedergutmachung“ (Touro University Berlin, 2024/2025; Deutschland, Belgien, Polen, Israel, ehemalige Sowjetunion) |
 | **Dauer** | ca. 25–40 Minuten pro Durchgang (geschätzt; verzweigte Handlung, mehrere Enden), zzgl. Nachbesprechung |
 
-**Anregungen zur Nachbereitung:** Welche Entscheidungen fielen schwer, und warum gab es oft keine „richtige“ Wahl? Was bedeutet der Begriff „Wiedergutmachung“ nach dem Spiel für Sie? Was lässt sich überhaupt wiedergutmachen, was nicht?
+**Mögliche Reflexionsfragen (zum Erproben):** Welche Entscheidungen fielen schwer, und warum gab es oft keine „richtige“ Wahl? Was bedeutet der Begriff „Wiedergutmachung“ nach dem Spiel für Sie? Was lässt sich überhaupt wiedergutmachen, was nicht?
 
 **Ideen zur Weiterentwicklung (aus dem Team):** hellere Beleuchtung dunkler Bereiche, Einleitung und Abschluss, stärkere Verbindungen zwischen den Szenen, technische Abläufe verbessern.
 
@@ -25,16 +29,17 @@ Entstanden im Sommersemester 2026 im Seminar „Erinnern mit Games – Erziehung
 
 ## Status
 
-Studentischer **Prototyp**. Inhalte wurden mit Sorgfalt erarbeitet, ersetzen aber keine fachwissenschaftliche Darstellung. Wir empfehlen, das Spiel in einen begleiteten Lernkontext mit Vor- und Nachbereitung einzubetten.
+Studentischer **Prototyp** aus einem Seminar, kein fertiges oder geprüftes Lernmaterial. Der Prototyp kann unvollständig sein, technische Fehler enthalten und Inhalte vereinfachen; er ersetzt keine fachwissenschaftliche Darstellung. Wer ihn in Lehre oder Bildungsarbeit ausprobieren möchte, sollte ihn vorher selbst durchspielen und in einen begleiteten Rahmen mit Vor- und Nachbereitung einbetten. Rückmeldungen und Weiterentwicklungen sind ausdrücklich willkommen.
 
 ## Spielen und Weiterentwickeln
 
-- **Online spielen:** https://no-safe-ground-memory.lovable.app/
+- **Online ausprobieren:** https://no-safe-ground-memory.lovable.app/
 - **Lokal starten:** Node.js installieren, dann `npm install` und `npm run dev`
+- **Weiterentwickeln:** Der Code steht unter MIT-Lizenz und darf frei kopiert, verändert und erweitert werden, zum Beispiel ausgehend von den Ideen des Teams oben.
 
 ## Lizenz
 
-Dieses Spiel ist eine Open Educational Resource (OER).
+Dieser Prototyp ist als Open Educational Resource (OER) veröffentlicht.
 
 - **Inhalte** (Texte, Spielmaterialien, Grafiken der Autor:innen, didaktische Hinweise): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)
 - **Programmcode**: [MIT-Lizenz](LICENSE)
