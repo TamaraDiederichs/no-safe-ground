@@ -39,7 +39,7 @@ Dieses Spiel ist eine Open Educational Resource (OER).
 - **Inhalte** (Texte, Spielmaterialien, Grafiken der Autor:innen, didaktische Hinweise): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de)
 - **Programmcode**: [MIT-Lizenz](LICENSE)
 
-**Ausgenommen von der freien Lizenz** sind wörtliche Zitate aus den Zeitzeugeninterviews des Projekts „Die Wirkung der Wiedergutmachung“ (Touro University Berlin). Diese sind nicht frei lizenziert; alle Rechte liegen bei den Rechteinhaber:innen. Ebenso ausgenommen sind Materialien Dritter, die in der Datei `QUELLEN.md` mit ihrer jeweiligen Lizenz aufgeführt sind.
+**Ausgenommen von der freien Lizenz** sind wörtliche Zitate aus den Zeitzeugeninterviews des Projekts „Die Wirkung der Wiedergutmachung“ (Touro University Berlin). Diese sind nicht frei lizenziert; alle Rechte liegen bei den Rechteinhaber:innen.
 
 ### So nennen Sie das Spiel bei Nachnutzung (TULLU)
 
