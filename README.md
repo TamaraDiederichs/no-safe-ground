@@ -1,5 +1,7 @@
 # No Safe Ground
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25047070.svg)](https://doi.org/10.5281/zenodo.25047070)
+
 > **Studentischer Prototyp, kein fertiges Lernspiel.** Das Spiel ist in einem Seminar entstanden und weder vollständig ausgearbeitet noch in der Bildungspraxis erprobt. Es kann getestet, untersucht und weiterentwickelt werden.
 
 Prototyp eines narrativen Entscheidungsspiels zur Erinnerung an den Holocaust und zur Frage der Wiedergutmachung. Die Spielenden begleiten das jüdische Mädchen Mira Lindner (fiktive, aus Interviews verdichtete Figur) in mehreren Akten durch Flucht, Verstecken, Befreiung und die Frage nach Wiedergutmachung. In jedem Akt sind Entscheidungen zu treffen, die sich teils erst später auswirken. Es gibt keinen „Sieg“.
@@ -34,6 +36,7 @@ Studentischer **Prototyp** aus einem Seminar, kein fertiges oder geprüftes Lern
 ## Spielen und Weiterentwickeln
 
 - **Online ausprobieren:** https://no-safe-ground-memory.lovable.app/
+- **Archivierte Fassung mit DOI (Zenodo):** https://doi.org/10.5281/zenodo.25047070
 - **Lokal starten:** Node.js installieren, dann `npm install` und `npm run dev`
 - **Weiterentwickeln:** Der Code steht unter MIT-Lizenz und darf frei kopiert, verändert und erweitert werden, zum Beispiel ausgehend von den Ideen des Teams oben.
 
@@ -48,4 +51,4 @@ Dieser Prototyp ist als Open Educational Resource (OER) veröffentlicht.
 
 ### So nennen Sie das Spiel bei Nachnutzung (TULLU)
 
-> „No Safe Ground“ von Julia Hessel, Lukas Jäger, Niklas Krotwaart, Anna Reyhe, Universität Koblenz (Konzeption und Betreuung: Tamara Diederichs, Inka Engel), Lizenz: CC BY 4.0, https://github.com/TamaraDiederichs/no-safe-ground
+> „No Safe Ground“ von Julia Hessel, Lukas Jäger, Niklas Krotwaart, Anna Reyhe, Universität Koblenz (Konzeption und Betreuung: Tamara Diederichs, Inka Engel), Lizenz: CC BY 4.0, https://doi.org/10.5281/zenodo.25047070
